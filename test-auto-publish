@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "Testing Longmao Auto Publish..."
+# (Simplified test script)
+docker exec mysql_test mysql -u wordpress -pwordpress -e "SELECT 1;" wordpress
